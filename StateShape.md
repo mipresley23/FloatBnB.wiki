@@ -1,4 +1,4 @@
-store = {
+    store = {
     session: {},
     spots: {
         spotId: {
@@ -12,15 +12,15 @@ store = {
     bookings: {
         bookingId: {
             bookingData {startDate, endDate},
-            user: {userData of user that booked}.
+            user: {userData of user that booked},
             spot: {spotData for the booking}
         },
         optionalOrderedList: []
     }
-   images: {
+    images: {
       imageId: {
           imageData {url},
           spot
         },
+      }
     }
-}
