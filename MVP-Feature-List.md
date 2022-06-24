@@ -32,3 +32,9 @@ FloatBnb, an Airbnb clone, is a website for users to list or book vacations stay
 * Discussion of two features that show off technical abilities
 * Discussion of both challenges faced and how they were solved
 * Code snippets to highlight the best code
+
+## 6 Bonus Features
+* Logged in users can leave reviews on a spot
+* All users can see all reviews on a spot
+* Logged in users can edit reviews they've left
+* Logged in users can delete reviews they've left
