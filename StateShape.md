@@ -3,8 +3,6 @@
       spots: {
           spotId: {
               spotData {createdBy user, address, price, etc. },
-              }
-              },
               images: {normalizedImageData}
           },
           optionalOrderedList: []
