@@ -25,3 +25,9 @@
 > * displays a spot info page listing detail about each spot
 > * logged in users can also click a button that brings up a form to book the spot
 > * logged in users that are also the spots creator have the options to edit or delete the spot
+
+* ### /bookings
+> * displays a list of all current bookings
+
+* ### /marinas
+> * displays a list of all marinas
