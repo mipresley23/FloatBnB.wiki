@@ -10,31 +10,33 @@ FloatBnb, an Airbnb clone, is a website for users to list or book vacations stay
 * Logged out users are directed to page listing available spots
 
 ## 2. Spots
-* All users can view spots
-* All users can view each spots detail page
-* Only logged in users can create a spot
-* Logged in users can edit spots they've created
-* Logged in users can delete spots they've created
+> * C: Logged in users can create a spot
+> * R: All users can see all spots and each spots details
+> * U: Logged in users can edit spots they've created
+> * D: Logged in users can delete spots they've created
 
 ## 3. Bookings
-* Logged in users can create a booking at a spot
-* Logged in users and see all of they're bookings
-* Logged in users can delete bookings they've created
+> * C: Logged in users can create bookings for a spot
+> * R: Logged in users can see their own bookings
+> * U: Logged in users can edit details of their bookings
+> * D: Logged in users can delete their own bookings
 
-## 4. Hosting on Heroku
+## 4. Profile Page
+> * R: Logged in users can see their profile page
+> * R: Profile page shows all user information and all spots/bookings/reviews of that user
+> * U: Logged in users can update their profile information --**BONUS**--
+> * D: Logged in users can delete spots/reviews/bookings from their profile page
 
-## 5 Production README 
-* Brief explanation of what the app is and does.
-* How to start development environment
-* Technologies used
-* Link to live site
-* Link to Wiki docs
-* Discussion of two features that show off technical abilities
-* Discussion of both challenges faced and how they were solved
-* Code snippets to highlight the best code
+## 5. Reviews --**BONUS**--
+> * C: Logged in users can create a review for a spot
+> * R: All users can see all reviews for each spot
+> * U: Logged in users can edit their own reviews
+> * D: Logged in users can delete their own reviews
 
-## 6 Bonus Features
-* Logged in users can leave reviews on a spot
-* All users can see all reviews on a spot
-* Logged in users can edit reviews they've left
-* Logged in users can delete reviews they've left
+## 6. Likes --**BONUS**--
+> * C: Logged in users can like a spot
+> * R: Logged in users can see all of the spots they like
+> * U/D: Logged in users can unlike a spot
+
+
+
